@@ -3,6 +3,10 @@ import 'dart:convert';
 class Document {
   final Map<String, Object?> _json;
   Document() : _json = jsonDecode(documentJson);
+
+  (String, {DateTime modified}) get metadata {
+    return ('My Document', modified: DateTime.now());
+  }
 }
 
 const documentJson = '''
