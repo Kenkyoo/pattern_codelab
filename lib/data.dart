@@ -133,7 +133,8 @@ const documentJson = '''
       "text": "03. Technical Architecture"
     },
     {
-      "p": "The application will follow a modular architecture, separating data models, business logic and presentation components."
+      "type": "p",
+      "text": "The application will follow a modular architecture, separating data models, business logic and presentation components."
     },
     {
       "type": "p",
