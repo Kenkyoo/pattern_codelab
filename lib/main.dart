@@ -30,15 +30,15 @@ class DocumentScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final metadataRecord = document.metadata;
+    final (title, :modified) = document.metadata;
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(metadataRecord.$1),
+        title: Text(title),
       ),
       body: Column(
         children: [
-          Text('Last modified ${metadataRecord.modified}'),
+          Text('Last modified $modified'),
         ],
       ),
     );
